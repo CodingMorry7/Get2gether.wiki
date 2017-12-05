@@ -1,5 +1,5 @@
 # Get2gether wiki!
-Information: This is a Task Manager Application for PCs. The application will help track your events in a calendar, prioritize the events for you to keep track of school and social life. To sum up it up, it is a application to help people who procrastinate too much, and/or help organize their daily life routines.
+Information: This is a Task Manager Application for PCs. The application will help track your events in a calendar, prioritize the events for you to keep track of school and social life. To sum it up, it is a application to help people who procrastinate too much, and help organize their daily life routines.
 
 # Software to Install
 1. QT: Framework for C++/C
